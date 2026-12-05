@@ -2,7 +2,7 @@
 
 Aplicación web interactiva para el monitoreo, documentación técnica y simulación de un prototipo IoT de detección de incendios basado en **ESP32**. Incluye integración con **Home Assistant / ESPHome**, mapa interactivo de conexiones y simulador de actuadores en tiempo real.
 
-🔗 **Demo en vivo:** [Explorar IGNIS en GitHub Pages](https://idanidots.github.io/IGNIS_PRO/)
+🔗 **Demo en vivo:** [Explorar IGNIS en GitHub Pages](https://idanidots.github.io/IGNIS/)
 
 ## ✨ Funcionalidades principales
 * **Monitoreo y conexión IoT:** Interfaz preparada para conectarse con dispositivos físicos mediante cliente de Home Assistant (`ha-client.js`) y ESPHome.
